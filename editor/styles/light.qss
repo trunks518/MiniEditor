@@ -1,0 +1,224 @@
+QMainWindow {
+    background-color: #ffffffff;
+    color: #000000ff;
+}
+
+QDockWidget {
+    background-color: #ffffffff;
+    color: #000000ff;
+}
+
+QDockWidget::title {
+    background-color: #ffffffff;
+    padding: 4px;
+    color: #000000ff;
+}
+
+QListWidget {
+    background-color: #ffffffff;
+    color: #000000ff;
+    border: 1px solid #ffffffff;
+}
+
+QLabel {
+    color: #000000ff;
+}
+
+QMenuBar {
+    background-color: #ffffffff;
+    color: #000000ff;
+}
+
+QMenuBar::item:selected {
+    background: #ffffffff;
+    color: #000000ff;
+}
+
+QMenu {
+    background-color: #ffffffff;
+    color: #000000ff;
+}
+
+QMenu::item:selected {
+    background-color: #ffffffff;
+    color: #000000ff;
+}
+
+QStatusBar {
+    background-color: #ffffffff;
+    color: #000000ff;
+}
+
+/* Tree widget background */
+QTreeWidget {
+    background-color: #ffffffff;
+    color: #000000ff;
+    border: 1px solid #444444;
+}
+
+/* Selected item */
+QTreeWidget::item:selected {
+    background-color: #ffffffff;
+    color: #000000ff;
+}
+
+/* Item hover */
+QTreeWidget::item:hover {
+    background-color: #ffffffff;
+}
+
+/* Text color for items */
+QTreeWidget::item {
+    color: #000000ff;
+}
+
+/* Branch arrows (expand/collapse indicators) */
+QTreeView::branch {
+    background: transparent;
+}
+
+QTreeView::branch:closed:has-children {
+    image: url(icons/branch_closed.png); /* optional custom icons */
+}
+
+QTreeView::branch:open:has-children {
+    image: url(icons/branch_open.png); /* optional custom icons */
+}
+
+/* ----- INSPECTOR SCROLL AREA ----- */
+
+QScrollArea {
+    background-color: #ffffffff;
+    border: none;
+}
+
+QScrollArea > QWidget > QWidget {
+    background-color: #ffffffff;
+}
+
+/* ----- INSPECTOR INNER WIDGET ----- */
+
+QWidget#InspectorInner {
+    background-color: #ffffffff;
+}
+
+/* ----- GROUP BOX (Components) ----- */
+
+QGroupBox {
+    font-weight: bold;
+    border: 1px solid #444;
+    margin-top: 8px;
+    border-radius: 4px;
+    padding-top: 10px; /* space for text */
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 4px 6px;
+}
+
+/* Make the indicator visible and larger */
+QGroupBox::indicator {
+    width: 14px;
+    height: 14px;
+}
+
+/* EXPANDED: ▼ */
+QGroupBox::indicator:checked {
+    content: "▼";
+    color: white;
+    font-size: 12px;
+}
+
+/* COLLAPSED: ▶ */
+QGroupBox::indicator:unchecked {
+    content: "▶";
+    color: white;
+    font-size: 12px;
+}
+QGroupBox::indicator {
+    width: 14px;
+    height: 14px;
+}
+
+/* ----- LABELS INSIDE THE INSPECTOR ----- */
+
+QLabel {
+    color: #ffffffff;
+}
+
+/* ----- FORM LAYOUT ROWS ----- */
+
+QFormLayout QWidget {
+    background: transparent;
+}
+/* QTreeWidget branch (expand/collapse arrows) */
+QTreeView::branch:has-children:!has-siblings:closed,
+QTreeView::branch:closed:has-children {
+    border-image: none;
+    image: url(:/qt-project.org/styles/commonstyle/images/branch-closed.png);
+}
+
+QTreeView::branch:has-children:!has-siblings:open,
+QTreeView::branch:open:has-children {
+    border-image: none;
+    image: url(:/qt-project.org/styles/commonstyle/images/branch-open.png);
+}
+
+QTreeView::branch {
+    background: transparent;
+}
+
+/* ----- QMessageBox Fixes ----- */
+
+QMessageBox {
+    background-color: #ffffffff;
+    color: #000000ff;
+}
+
+QMessageBox QLabel {
+    color: #000000ff;
+    background-color: transparent;
+}
+
+QMessageBox QPushButton {
+    background-color: #ffffffff;
+    color: #000000ff;
+    border: 1px solid #666666;
+    padding: 4px 10px;
+    min-width: 70px;
+}
+
+QMessageBox QPushButton:hover {
+    background-color: #ffffffff;
+}
+
+QMessageBox QPushButton:pressed {
+    background-color: #ffffffff;
+}
+
+QLabel#DockTitleLabel {
+    color: black;
+    font-weight: bold;
+}
+
+QDockWidget > QWidget {
+    border: 1px solid #444;
+}
+
+QDockWidget {
+    border: 1px solid #666;
+    border-radius: 2px;
+}
+
+QDockWidget QWidget#DockContent {
+    border: 1px solid #444;
+    background-color: #ffffffff;
+}
+
+QFrame {
+    border: 1px solid #444;
+    border-radius: 4px;
+    background-color: #ffffffff;
+}
